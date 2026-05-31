@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
+<meta name="theme-color" content="#0b0b0c"/>
+<title>Live Advisor</title>
+<link rel="manifest" href="manifest.webmanifest"/>
+<link rel="apple-touch-icon" href="icon-180.png"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="app">
+
+<header class="top">
+  <h1>Live Advisor</h1>
+  <div class="pill">Tournament</div>
+</header>
+
+<section class="cards-row">
+
+  <div class="card" id="heroCard1">
+    <div class="card-face" id="cardDisplay1">A♠</div>
+
+    <div class="picker">
+      <div class="wheel" id="rankWheel"></div>
+      <div class="wheel" id="suitWheel"></div>
+    </div>
+  </div>
+
+  <div class="card small" id="heroCard2">
+    <div class="card-face red">K♦</div>
+  </div>
+
+</section>
+
+<section class="control">
+<label>Your Stack</label>
+
+<div class="stepper">
+<button onclick="changeValue('stack',-1)">−</button>
+<div id="stack">25 BB</div>
+<button onclick="changeValue('stack',1)">+</button>
+</div>
+</section>
+
+<section class="control">
+<label>Pot</label>
+
+<div class="stepper">
+<button onclick="changeValue('pot',-1)">−</button>
+<div id="pot">6 BB</div>
+<button onclick="changeValue('pot',1)">+</button>
+</div>
+</section>
+
+<section class="control">
+<label>To Call</label>
+
+<div class="stepper">
+<button onclick="changeValue('call',-1)">−</button>
+<div id="call">2 BB</div>
+<button onclick="changeValue('call',1)">+</button>
+</div>
+</section>
+
+</div>
+
+<div class="bottom-sheet">
+
+<div class="grab"></div>
+
+<div class="action">CALL</div>
+
+<div class="metrics">
+<div class="metric green">EQ 47%</div>
+<div class="metric">Pot Odds 25%</div>
+<div class="metric">Strong</div>
+<div class="metric">+0.82 BB EV</div>
+</div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

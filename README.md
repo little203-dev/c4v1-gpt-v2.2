@@ -1,1 +1,4 @@
-# c4v1-gpt-v2.2
+
+Upload all files directly to GitHub repo root.
+Enable GitHub Pages:
+Settings -> Pages -> main/root
